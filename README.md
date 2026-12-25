@@ -88,9 +88,8 @@ us-accidents-analysis/
 │   ├── US_Accidents_Dashboard.pbit      (template without data; optional)
 │   └── screenshots/
 ├── report/
-│   └── report.pdf
-└── data/
-    └── README.md                        (where to download the dataset)
+   └── report.pdf
+                       (where to download the dataset)
 ```
 
 ## How to reproduce
