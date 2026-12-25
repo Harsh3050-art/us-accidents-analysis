@@ -14,7 +14,7 @@ Authorities have limited budgets, so they need evidence on when, where and under
 
 ## Dataset
 
-- **Source:** US Accidents (2016-2023), Moosavi et al., Kaggle - [add link here]
+- **Source:** US Accidents (2016-2023), Moosavi et al., Kaggle - (https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents)
 - **Licence:** CC BY-NC-SA 4.0 (non-commercial, attribution required)
 - **Used here:** a 500,000-row sample; 497,837 rows and 49 states after cleaning
 - **Not included in this repository** (file size and licence). Download it from Kaggle and follow *How to reproduce* below.
@@ -37,13 +37,6 @@ Authorities have limited budgets, so they need evidence on when, where and under
 | 4 | Weather and Environmental Impact | Weather conditions, temperature, visibility, wind direction, average weather KPIs |
 | 5 | Road Features and Severity Deep-Dive | Accidents by road feature, severity mix per feature, duration by severity, overall severity distribution |
 
-![Page 1 - Intro and filters](powerbi/screenshots/page1_intro.png)
-![Page 2 - Time](powerbi/screenshots/page2_time.png)
-![Page 3 - Geography](powerbi/screenshots/page3_geography.png)
-![Page 4 - Weather](powerbi/screenshots/page4_weather.png)
-![Page 5 - Road features](powerbi/screenshots/page5_road_features.png)
-
-Full export: [`powerbi/US_Accidents_Dashboard.pdf`](powerbi/US_Accidents_Dashboard.pdf)
 
 ## SQL analysis
 
