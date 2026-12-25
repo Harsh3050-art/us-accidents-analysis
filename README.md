@@ -89,7 +89,6 @@ us-accidents-analysis/
 │   └── screenshots/
 ├── report/
    └── report.pdf
-                       (where to download the dataset)
 ```
 
 ## How to reproduce
